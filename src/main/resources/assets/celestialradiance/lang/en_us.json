@@ -12,5 +12,7 @@
   "item.celestialradiance.resonant_copper": "Resonant Copper",
   "item.celestialradiance.resonant_iron": "Resonant Iron",
 
-  "item.celestialradiance.": ""
+  "item.celestialradiance.": "",
+  "creativemodetab.celestialradiance.celestial_radiance_items": "Celestial Radiance Items",
+  "creativemodetab.celestialradiance.celestial_radiance_blocks": "Celestial Radiance Blocks"
 }

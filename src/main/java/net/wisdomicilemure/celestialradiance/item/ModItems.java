@@ -28,7 +28,12 @@ public class ModItems {
     public static final Item RESONANT_IRON = registerItem("resonant_iron", Item::new);
 
 
-    //public static final Item STONE_ROD = registerItem("stone_rod", Item::new);
+    public static final Item STONE_ROD = registerItem("stone_rod", Item::new);
+    public static final Item GRANITE_ROD = registerItem("granite_rod", Item::new);
+    public static final Item DIORITE_ROD = registerItem("diorite_rod", Item::new);
+    public static final Item ANDESITE_ROD = registerItem("andesite_rod", Item::new);
+    public static final Item DEEPSLATE_ROD = registerItem("deepslate_rod", Item::new);
+    public static final Item TUFF_ROD = registerItem("tuff_rod", Item::new);
 
 
 
@@ -54,19 +59,6 @@ public class ModItems {
     public static void registerModItems() {
         CelestialRadiance.LOGGER.info("Registering Mod Items for " + CelestialRadiance.MOD_ID);
 
-        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.INGREDIENTS).register(fabricCreativeModeTabOutput -> {
-            fabricCreativeModeTabOutput.accept(SUNSTONE);
-            fabricCreativeModeTabOutput.accept(MOONSTONE);
-            fabricCreativeModeTabOutput.accept(RESONANT_AMETHYST);
-            fabricCreativeModeTabOutput.accept(RADIANT_QUARTZ);
-            fabricCreativeModeTabOutput.accept(SOUL_QUARTZ);
 
-            fabricCreativeModeTabOutput.accept(RED_GOLD);
-            fabricCreativeModeTabOutput.accept(SOLAR_GOLD);
-            fabricCreativeModeTabOutput.accept(BLUE_SILVER);
-            fabricCreativeModeTabOutput.accept(LUNAR_SILVER);
-            fabricCreativeModeTabOutput.accept(RESONANT_COPPER);
-            fabricCreativeModeTabOutput.accept(RESONANT_IRON);
-        });
     }
 }
