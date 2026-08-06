@@ -17,6 +17,7 @@ public class CelestialRadiance implements ModInitializer {
 	@Override
 	public void onInitialize() {
         ModCreativeModeTabs.registerModCreativeModeTabs();
+
         ModItems.registerModItems();
         ModBlocks.registerModBlocks();
 

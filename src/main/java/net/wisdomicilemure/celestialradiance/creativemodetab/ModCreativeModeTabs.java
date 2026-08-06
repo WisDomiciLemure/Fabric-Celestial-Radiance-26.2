@@ -8,6 +8,7 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.ItemStack;
 import net.wisdomicilemure.celestialradiance.CelestialRadiance;
+import net.wisdomicilemure.celestialradiance.block.ModBlocks;
 import net.wisdomicilemure.celestialradiance.item.ModItems;
 
 public class ModCreativeModeTabs {
@@ -46,10 +47,10 @@ public class ModCreativeModeTabs {
     public static final CreativeModeTab CELESTIAL_RADIANCE_BLOCK_TAB = Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB,
             Identifier.fromNamespaceAndPath(CelestialRadiance.MOD_ID, "celestial_radiance_blocks"),
             FabricCreativeModeTab.builder()
-                    .icon(() -> new ItemStack(ModItems.RESONANT_AMETHYST))
+                    .icon(() -> new ItemStack(ModBlocks.RESONANT_AMETHYST_BLOCK))
                     .title(Component.translatable("creativemodetab.celestialradiance.celestial_radiance_blocks"))
                     .displayItems((parameters, output) -> {
-                        //output.accept(ModBlocks.);
+                        output.accept(ModBlocks.RESONANT_AMETHYST_BLOCK);
 
 
                     }).build());
