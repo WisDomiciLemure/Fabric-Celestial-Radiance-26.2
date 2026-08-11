@@ -26,6 +26,24 @@ public class ModItems {
     public static final Item RESONANT_IRON = registerItem("resonant_iron", Item::new);
 
 
+    public static final Item STONEMASONS_CHISEL = registerItem("stonemasons_chisel",
+            properties -> {
+                return new Item(
+                        properties
+                                .stacksTo(1)
+                                //.craftRemainder(ModItems.STONEMASONS_CHISEL_)
+                );
+            });
+    /*public static final Item STONEMASONS_CHISEL_ = registerItem("stonemasons_chisel",
+            properties -> {
+                return new Item(properties.stacksTo(1).craftRemainder(ModItems.STONEMASONS_CHISEL));
+            });
+
+     */
+    public static final Item STONEMASONS_CHISEL_HEAD = registerItem("stonemasons_chisel_head", Item::new);
+
+    public static final Item STONE_BLANK = registerItem("stone_blank", Item::new);
+
     public static final Item STONE_ROD = registerItem("stone_rod", Item::new);
     public static final Item GRANITE_ROD = registerItem("granite_rod", Item::new);
     public static final Item DIORITE_ROD = registerItem("diorite_rod", Item::new);

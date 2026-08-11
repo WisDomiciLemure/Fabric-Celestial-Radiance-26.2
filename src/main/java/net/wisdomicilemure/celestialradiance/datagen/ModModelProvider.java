@@ -20,7 +20,7 @@ public class ModModelProvider extends FabricModelProvider {
 
     @Override
     public void generateItemModels(ItemModelGenerators itemModelGenerators) {
-        itemModelGenerators.generateFlatItem(ModItems.SUNSTONE, ModelTemplates.FLAT_ITEM);
+        /*itemModelGenerators.generateFlatItem(ModItems.SUNSTONE, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.generateFlatItem(ModItems.MOONSTONE, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.generateFlatItem(ModItems.RESONANT_AMETHYST, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.generateFlatItem(ModItems.RADIANT_QUARTZ, ModelTemplates.FLAT_ITEM);
@@ -32,5 +32,23 @@ public class ModModelProvider extends FabricModelProvider {
         itemModelGenerators.generateFlatItem(ModItems.LUNAR_SILVER, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.generateFlatItem(ModItems.RESONANT_COPPER, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.generateFlatItem(ModItems.RESONANT_IRON, ModelTemplates.FLAT_ITEM);
+
+         */
+
+        itemModelGenerators.generateFlatItem(ModItems.STONEMASONS_CHISEL, ModelTemplates.FLAT_ITEM);
+        //itemModelGenerators.generateFlatItem(ModItems.STONEMASONS_CHISEL_, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.STONEMASONS_CHISEL_HEAD, ModelTemplates.FLAT_ITEM);
+
+        /*
+        itemModelGenerators.generateFlatItem(ModItems.STONE_BLANK, ModelTemplates.FLAT_ITEM);
+
+        itemModelGenerators.generateFlatItem(ModItems.STONE_ROD, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.GRANITE_ROD, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.DIORITE_ROD, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.ANDESITE_ROD, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.DEEPSLATE_ROD, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.TUFF_ROD, ModelTemplates.FLAT_ITEM);
+
+         */
     }
 }

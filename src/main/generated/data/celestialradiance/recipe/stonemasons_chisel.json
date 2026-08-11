@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "stonemasonry",
+  "key": {
+    "H": "celestialradiance:stonemasons_chisel_head",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "H",
+    "S"
+  ],
+  "result": {
+    "id": "celestialradiance:stonemasons_chisel"
+  }
+}

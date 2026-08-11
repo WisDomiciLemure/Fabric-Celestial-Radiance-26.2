@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "stonemasonry",
+  "key": {
+    "N": "minecraft:iron_nugget"
+  },
+  "pattern": [
+    "N",
+    "N"
+  ],
+  "result": {
+    "id": "celestialradiance:stonemasons_chisel_head"
+  }
+}

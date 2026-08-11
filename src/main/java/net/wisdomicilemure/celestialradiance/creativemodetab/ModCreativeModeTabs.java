@@ -34,6 +34,8 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.RESONANT_IRON);
 
 
+                        output.accept(ModItems.STONEMASONS_CHISEL);
+
                         output.accept(ModItems.STONE_ROD);
                         output.accept(ModItems.GRANITE_ROD);
                         output.accept(ModItems.DIORITE_ROD);
