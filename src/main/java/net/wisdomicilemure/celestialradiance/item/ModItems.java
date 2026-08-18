@@ -1,6 +1,7 @@
 package net.wisdomicilemure.celestialradiance.item;
 
 import net.minecraft.core.Registry;
+import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
@@ -18,19 +19,44 @@ public class ModItems {
     public static final Item RADIANT_QUARTZ = registerItem("radiant_quartz", Item::new);
     public static final Item SOUL_QUARTZ = registerItem("soul_quartz", Item::new);
 
+    public static final Item SILVER = registerItem("silver", Item::new);
+
     public static final Item RED_GOLD = registerItem("red_gold", Item::new);
-    public static final Item SOLAR_GOLD = registerItem("solar_gold", Item::new);
+    public static final Item SOLAR_GOLD = registerItem("solar_gold",
+            properties -> {
+        return new Item(
+                properties.component(DataComponents.ENCHANTMENT_GLINT_OVERRIDE, true)
+        );
+    });
     public static final Item BLUE_SILVER = registerItem("blue_silver", Item::new);
-    public static final Item LUNAR_SILVER = registerItem("lunar_silver", Item::new);
+    public static final Item LUNAR_SILVER = registerItem("lunar_silver", properties -> {
+        return new Item(
+                properties.component(DataComponents.ENCHANTMENT_GLINT_OVERRIDE, true)
+        );
+    });
     public static final Item RESONANT_COPPER = registerItem("resonant_copper", Item::new);
     public static final Item RESONANT_IRON = registerItem("resonant_iron", Item::new);
 
 
-    public static final Item STONEMASONS_CHISEL = registerItem("stonemasons_chisel",
+    /*
+        public static final Item STONEMASONS_CHISEL_HEAD = registerItem("stonemasons_chisel_head", Item::new);
+        public static final Item STONEMASONS_CHISEL = registerItem("stonemasons_chisel",
             properties -> {
                 return new Item(
                         properties
                                 .stacksTo(1)
+                                //.craftRemainder(ModItems.STONEMASONS_CHISEL_)
+                );
+            });
+
+     */
+    public static final Item FLINT_SHARD = registerItem("flint_shard", Item::new);
+    public static final Item FLINT_CHISEL_HEAD = registerItem("flint_chisel_head", Item::new);
+    public static final Item FLINT_CHISEL = registerItem("flint_chisel",
+            properties -> {
+                return new Item(
+                        properties
+                                .stacksTo(4)
                                 //.craftRemainder(ModItems.STONEMASONS_CHISEL_)
                 );
             });
@@ -40,11 +66,13 @@ public class ModItems {
             });
 
      */
-    public static final Item STONEMASONS_CHISEL_HEAD = registerItem("stonemasons_chisel_head", Item::new);
 
     public static final Item STONE_BLANK = registerItem("stone_blank", Item::new);
 
+
+    public static final Item STONE_BOWL = registerItem("stone_bowl", Item::new);
     public static final Item STONE_ROD = registerItem("stone_rod", Item::new);
+
     public static final Item GRANITE_ROD = registerItem("granite_rod", Item::new);
     public static final Item DIORITE_ROD = registerItem("diorite_rod", Item::new);
     public static final Item ANDESITE_ROD = registerItem("andesite_rod", Item::new);
@@ -54,6 +82,10 @@ public class ModItems {
 
 
 
+
+    public static ResourceKey<Item> getRK(Item item) {
+        return BuiltInRegistries.ITEM.getResourceKey(item).get();
+    }
 
 
     private static Item registerItem(String name, Function<Item.Properties, Item> function) {

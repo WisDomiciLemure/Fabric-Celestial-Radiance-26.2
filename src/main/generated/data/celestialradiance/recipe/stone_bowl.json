@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "stonemasonry",
+  "key": {
+    "H": "celestialradiance:flint_chisel",
+    "S": "#celestialradiance:can_chisel"
+  },
+  "pattern": [
+    "S S",
+    " SH"
+  ],
+  "result": {
+    "count": 3,
+    "id": "celestialradiance:stone_bowl"
+  }
+}

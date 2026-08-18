@@ -3,7 +3,7 @@
   "category": "equipment",
   "group": "stonemasonry",
   "key": {
-    "H": "celestialradiance:stonemasons_chisel_head",
+    "H": "celestialradiance:flint_chisel_head",
     "S": "minecraft:stick"
   },
   "pattern": [
@@ -11,6 +11,6 @@
     "S"
   ],
   "result": {
-    "id": "celestialradiance:stonemasons_chisel"
+    "id": "celestialradiance:flint_chisel"
   }
 }

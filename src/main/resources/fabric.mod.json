@@ -18,6 +18,9 @@
 		"main": [
 			"net.wisdomicilemure.celestialradiance.CelestialRadiance"
 		],
+		"client": [
+			"net.wisdomicilemure.celestialradiance.CelestialRadianceClient"
+		],
 		"fabric-datagen": [
 			"net.wisdomicilemure.celestialradiance.CelestialRadianceDataGenerator"
 		]

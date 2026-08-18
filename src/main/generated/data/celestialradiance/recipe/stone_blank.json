@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "stonemasonry",
+  "ingredients": [
+    "celestialradiance:flint_chisel",
+    "minecraft:stone"
+  ],
+  "result": {
+    "count": 9,
+    "id": "celestialradiance:stone_blank"
+  }
+}

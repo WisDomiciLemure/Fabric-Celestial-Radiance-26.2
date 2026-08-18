@@ -12,6 +12,7 @@ import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 import net.wisdomicilemure.celestialradiance.CelestialRadiance;
+import net.wisdomicilemure.celestialradiance.block.custom.ImbuementAltarBlock;
 
 import java.util.function.Function;
 
@@ -28,6 +29,13 @@ public class ModBlocks {
             ));
 
 
+
+
+    public static final Block IMBUEMENT_ALTAR_BLOCK = registerBlock("imbuement_altar_block",
+            properties -> new ImbuementAltarBlock(
+                    properties
+                            .strength(2f)
+            ));
 
 
 

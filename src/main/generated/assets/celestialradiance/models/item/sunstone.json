@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "celestialradiance:item/stonemasons_chisel_head"
+    "layer0": "celestialradiance:item/sunstone"
   }
 }

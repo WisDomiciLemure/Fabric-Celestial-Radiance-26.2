@@ -26,6 +26,8 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.RADIANT_QUARTZ);
                         output.accept(ModItems.SOUL_QUARTZ);
 
+                        output.accept(ModItems.SILVER);
+
                         output.accept(ModItems.RED_GOLD);
                         output.accept(ModItems.SOLAR_GOLD);
                         output.accept(ModItems.BLUE_SILVER);
@@ -34,14 +36,18 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.RESONANT_IRON);
 
 
-                        output.accept(ModItems.STONEMASONS_CHISEL);
+                        output.accept(ModItems.FLINT_SHARD);
+                        output.accept(ModItems.FLINT_CHISEL);
+                        output.accept(ModItems.FLINT_CHISEL_HEAD);
 
                         output.accept(ModItems.STONE_ROD);
+                        /*
                         output.accept(ModItems.GRANITE_ROD);
                         output.accept(ModItems.DIORITE_ROD);
                         output.accept(ModItems.ANDESITE_ROD);
                         output.accept(ModItems.DEEPSLATE_ROD);
                         output.accept(ModItems.TUFF_ROD);
+                        */
 
 
                     }).build());
@@ -52,7 +58,10 @@ public class ModCreativeModeTabs {
                     .icon(() -> new ItemStack(ModBlocks.RESONANT_AMETHYST_BLOCK))
                     .title(Component.translatable("creativemodetab.celestialradiance.celestial_radiance_blocks"))
                     .displayItems((parameters, output) -> {
+
                         output.accept(ModBlocks.RESONANT_AMETHYST_BLOCK);
+
+                        output.accept(ModBlocks.IMBUEMENT_ALTAR_BLOCK);
 
 
                     }).build());

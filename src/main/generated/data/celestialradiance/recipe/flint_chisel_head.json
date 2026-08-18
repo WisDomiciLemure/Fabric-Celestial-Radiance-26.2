@@ -3,13 +3,13 @@
   "category": "equipment",
   "group": "stonemasonry",
   "key": {
-    "N": "minecraft:iron_nugget"
+    "N": "celestialradiance:flint_shard"
   },
   "pattern": [
     "N",
     "N"
   ],
   "result": {
-    "id": "celestialradiance:stonemasons_chisel_head"
+    "id": "celestialradiance:flint_chisel_head"
   }
 }
