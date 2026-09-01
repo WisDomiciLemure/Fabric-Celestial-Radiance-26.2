@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "celestialradiance:block/packed_gravel_block"
+  }
+}

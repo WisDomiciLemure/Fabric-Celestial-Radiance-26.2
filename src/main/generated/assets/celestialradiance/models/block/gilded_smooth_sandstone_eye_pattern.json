@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "celestialradiance:block/gilded_smooth_sandstone_eye_pattern_top",
+    "side": "celestialradiance:block/gilded_smooth_sandstone_eye_pattern_side"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "celestialradiance:imbuing",
+  "ingredients": [
+    "minecraft:gold_ingot",
+    "celestialradiance:sunstone"
+  ],
+  "result": {
+    "id": "celestialradiance:red_gold"
+  }
+}

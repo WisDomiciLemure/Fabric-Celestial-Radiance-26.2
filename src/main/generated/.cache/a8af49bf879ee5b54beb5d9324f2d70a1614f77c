@@ -1,0 +1,6 @@
+// 26.2	-999999999-01-01T00:00:00	Celestial Radiance/Tags for minecraft:block
+c38bd919a85020213a29d408ffb88b9b2fbe49d0 data/celestialradiance/tags/block/gilded_lapis.json
+8d0970f0af503ae02dd06509254f939cce3cc917 data/celestialradiance/tags/block/gilded_smooth_sandstone.json
+afb252e3439f0a7e72fe1ddc27c2021995de1b72 data/minecraft/tags/block/crystal_sound_blocks.json
+2177750e610ceb38b81b9b18ac6e62e80d5248e2 data/minecraft/tags/block/mineable/pickaxe.json
+319bf9c476efb106c415fb170e7ca7b6f33c657e data/minecraft/tags/block/needs_stone_tool.json

@@ -1,0 +1,10 @@
+{
+  "type": "celestialradiance:imbuing",
+  "ingredients": [
+    "minecraft:quartz",
+    "minecraft:soul_sand"
+  ],
+  "result": {
+    "id": "celestialradiance:soul_quartz"
+  }
+}

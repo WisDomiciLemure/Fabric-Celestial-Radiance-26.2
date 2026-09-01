@@ -9,13 +9,19 @@ import net.wisdomicilemure.celestialradiance.CelestialRadiance;
 
 public class ModTags {
 
+    private static Identifier id(String path) {
+        return Identifier.fromNamespaceAndPath(CelestialRadiance.MOD_ID, path);
+    }
+
     public static class Blocks {
 
+        public static final TagKey<Block> GILDED_LAPIS = createTag("gilded_lapis");
+        public static final TagKey<Block> GILDED_SMOOTH_SANDSTONE = createTag("gilded_smooth_sandstone");
 
 
 
         private static TagKey<Block> createTag(String name) {
-            return TagKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(CelestialRadiance.MOD_ID, name));
+            return TagKey.create(Registries.BLOCK, id(name));
         }
     }
 
@@ -29,7 +35,7 @@ public class ModTags {
 
 
         private static TagKey<Item> createTag(String name) {
-            return TagKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(CelestialRadiance.MOD_ID, name));
+            return TagKey.create(Registries.ITEM, id(name));
         }
     }
 

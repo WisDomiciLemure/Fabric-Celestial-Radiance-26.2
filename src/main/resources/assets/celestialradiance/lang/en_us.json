@@ -14,6 +14,10 @@
   "item.celestialradiance.resonant_copper": "Resonant Copper",
   "item.celestialradiance.resonant_iron": "Resonant Iron",
 
+  "item.celestialradiance.flint_shard": "Flint Shard",
+  "item.celestialradiance.flint_chisel_head": "Flint Chisel Head",
+  "item.celestialradiance.flint_chisel": "Flint Chisel",
+
   "item.celestialradiance.stonemasons_chisel": "Stonemasons Chisel",
   "item.celestialradiance.stonemasons_chisel_": "Stonemasons Chisel",
   "item.celestialradiance.stonemasons_chisel_head": "Stonemasons Chisel Head",
@@ -21,16 +25,44 @@
   "item.celestialradiance.stone_blank": "Stone Blank",
 
   "item.celestialradiance.stone_rod": "Stone Rod",
-  "item.celestialradiance.granite_rod": "Granite Rod",
-  "item.celestialradiance.diorite_rod": "Diorite Rod",
-  "item.celestialradiance.andesite_rod": "Andesite Rod",
-  "item.celestialradiance.deepslate_rod": "Deepslate Rod",
-  "item.celestialradiance.tuff_rod": "Tuff Rod",
+  "item.celestialradiance.stone_bowl": "Stone Bowl",
 
-  "item.celestialradiance.": "",
+  "item.celestialradiance.mortar_and_pestle": "Mortar and Pestle",
+
+  "item.celestialradiance.bone_dust": "Bone Dust",
+
+
 
 
   "block.celestialradiance.resonant_amethyst_block": "Block of Resonant Amethyst",
+
+  "block.celestialradiance.loose_gravel_block": "Loose Gravel",
+  "block.celestialradiance.packed_gravel_block": "Packed Gravel",
+
+  "block.celestialradiance.imbuement_altar_block": "Imbuement Altar Block",
+
+  "block.celestialradiance.gilded_lapis_basic_pattern": "Gilded Lapis Basic Pattern",
+  "block.celestialradiance.gilded_lapis_complex_pattern": "Gilded Lapis Complex Pattern",
+  "block.celestialradiance.gilded_lapis_eye_pattern": "Gilded Lapis Eye Pattern",
+  "block.celestialradiance.gilded_lapis_diamond_pattern": "Gilded Lapis Diamond Pattern",
+  "block.celestialradiance.gilded_lapis_stripe_pattern": "Gilded Lapis Stripe Pattern",
+  "block.celestialradiance.gilded_lapis_double_stripe_pattern": "Gilded Lapis Double Stripe Pattern",
+  "block.celestialradiance.gilded_lapis_square_ends_pattern": "Gilded Lapis Square Ends Pattern",
+  "block.celestialradiance.gilded_lapis_v_pattern": "Gilded Lapis V Pattern",
+  "block.celestialradiance.gilded_lapis_x_pattern": "Gilded Lapis X Pattern",
+  "block.celestialradiance.gilded_lapis_y_pattern": "Gilded Lapis Y Pattern",
+
+  "block.celestialradiance.gilded_smooth_sandstone_basic_pattern": "Gilded Smooth Sandstone Basic Pattern",
+  "block.celestialradiance.gilded_smooth_sandstone_complex_pattern": "Gilded Smooth Sandstone Complex Pattern",
+  "block.celestialradiance.gilded_smooth_sandstone_eye_pattern": "Gilded Smooth Sandstone Eye Pattern",
+  "block.celestialradiance.gilded_smooth_sandstone_diamond_pattern": "Gilded Smooth Sandstone Diamond Pattern",
+  "block.celestialradiance.gilded_smooth_sandstone_stripe_pattern": "Gilded Smooth Sandstone Stripe Pattern",
+  "block.celestialradiance.gilded_smooth_sandstone_double_stripe_pattern": "Gilded Smooth Sandstone Double Stripe Pattern",
+  "block.celestialradiance.gilded_smooth_sandstone_square_ends_pattern": "Gilded Smooth Sandstone Square Ends Pattern",
+  "block.celestialradiance.gilded_smooth_sandstone_v_pattern": "Gilded Smooth Sandstone V Pattern",
+  "block.celestialradiance.gilded_smooth_sandstone_x_pattern": "Gilded Smooth Sandstone X Pattern",
+  "block.celestialradiance.gilded_smooth_sandstone_y_pattern": "Gilded Smooth Sandstone Y Pattern",
+
 
   "creativemodetab.celestialradiance.celestial_radiance_items": "Celestial Radiance Items",
   "creativemodetab.celestialradiance.celestial_radiance_blocks": "Celestial Radiance Blocks"

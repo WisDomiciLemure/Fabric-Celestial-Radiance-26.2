@@ -8,6 +8,7 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.world.inventory.MenuType;
 import net.wisdomicilemure.celestialradiance.CelestialRadiance;
 import net.wisdomicilemure.celestialradiance.menu.custom.ImbuementAltarMenu;
+import net.wisdomicilemure.celestialradiance.menu.custom.MortarAndPestleMenu;
 
 public class ModMenuTypes {
 
@@ -20,6 +21,14 @@ public class ModMenuTypes {
             Registry.register(BuiltInRegistries.MENU, id("imbuement_altar_menu"),
                     new ExtendedMenuType<>(ImbuementAltarMenu::new, BlockPos.STREAM_CODEC)
             );
+
+    /*
+    public static final MenuType<MortarAndPestleMenu> MORTAR_AND_PESTLE_MENU =
+            Registry.register(BuiltInRegistries.MENU, id("mortar_and_pestle_menu"),
+                    new ExtendedMenuType<>(MortarAndPestleMenu::new, BlockPos.STREAM_CODEC)
+            );
+
+     */
 
 
     public static void registerModMenuTypes() {

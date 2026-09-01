@@ -3,15 +3,15 @@
 	"id": "celestialradiance",
 	"version": "${version}",
 	"name": "Celestial Radiance",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "Initial idea was to have an Egyptian revival/Art Deco themed magic mod \nbased on resonance, imbuement of properties, and magic items themed after\nSolar and Lunar concepts, with light/heat manifestation and simple \nnecromancy or mob summoning.",
 	"authors": [
 		"WisDomiciLemure"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
+		"homepage": "",
 		"sources": ""
 	},
-	"license": "CC0-1.0",
+	"license": "MIT-License",
 	"icon": "assets/celestialradiance/icon.png",
 	"environment": "*",
 	"entrypoints": {

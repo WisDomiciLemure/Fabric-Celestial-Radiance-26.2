@@ -8,6 +8,7 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.network.protocol.Packet;
 import net.minecraft.network.protocol.game.ClientGamePacketListener;
 import net.minecraft.network.protocol.game.ClientboundBlockEntityDataPacket;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.Container;
 import net.minecraft.world.ContainerHelper;
 import net.minecraft.world.MenuProvider;
@@ -16,6 +17,8 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.inventory.AbstractContainerMenu;
 import net.minecraft.world.inventory.ContainerData;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.crafting.RecipeHolder;
+import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockState;
@@ -23,7 +26,12 @@ import net.minecraft.world.level.storage.ValueInput;
 import net.minecraft.world.level.storage.ValueOutput;
 import net.wisdomicilemure.celestialradiance.block.entity.ModBlockEntities;
 import net.wisdomicilemure.celestialradiance.menu.custom.ImbuementAltarMenu;
+import net.wisdomicilemure.celestialradiance.recipe.ModRecipes;
+import net.wisdomicilemure.celestialradiance.recipe.custom.ImbuementAltarRecipe;
+import net.wisdomicilemure.celestialradiance.recipe.custom.ImbuementAltarRecipeInput;
 import org.jspecify.annotations.Nullable;
+
+import java.util.Optional;
 
 public class ImbuementAltarBlockEntity extends BlockEntity implements MenuProvider, Container {
 
@@ -31,12 +39,16 @@ public class ImbuementAltarBlockEntity extends BlockEntity implements MenuProvid
 
     private static final int INPUT_SLOT_1 = 0;
     private static final int INPUT_SLOT_2 = 1;
-    private static final int OUTPUT_SLOT = 3;
+    private static final int OUTPUT_SLOT = 2;
+
+    private static final int IMBUEMENT_BASE = INPUT_SLOT_1;
+    private static final int IMBUEMENT_MATERIAL = INPUT_SLOT_2;
+    private static final int IMBUEMENT_RESULT = OUTPUT_SLOT;
 
     private final ContainerData data;
     private int progress = 0;
-    private int maxProgress = 72;
-    private final int DEFAULT_MAX_PROGRESS = 72;
+    private int maxProgress = 30;
+    private final int DEFAULT_MAX_PROGRESS = 30;
 
 
 
@@ -101,6 +113,96 @@ public class ImbuementAltarBlockEntity extends BlockEntity implements MenuProvid
         ContainerHelper.loadAllItems(input, inventory);
     }
 
+
+
+
+
+
+/// ///
+
+public void tick(Level level, BlockPos pPos, BlockState pState) {
+    if (hasRecipe() && isOutputSlotEmptyOrReceivable()) {
+        increaseCraftingProgress();
+        //level.setBlockAndUpdate(pPos, pState.setValue(GrowthChamberBlock.LIT, true));
+        //setChanged(level, pPos, pState);
+
+
+
+        if (hasCraftingFinished()) {
+            craftItem();
+            resetProgress();
+        }
+
+    } else {
+        resetProgress();
+        //level.setBlockAndUpdate(pPos, pState.setValue(GrowthChamberBlock.LIT, false));
+    }
+}
+
+    private void resetProgress() {
+        this.progress = 0;
+        this.maxProgress = DEFAULT_MAX_PROGRESS;
+    }
+
+    private void craftItem() {
+        Optional<RecipeHolder<ImbuementAltarRecipe>> recipe = getCurrentRecipe();
+        ItemStack output = recipe.get().value().output().create();
+
+        this.removeItem(IMBUEMENT_BASE, 1);
+        this.removeItem(IMBUEMENT_MATERIAL, 1);
+        this.setItem(IMBUEMENT_RESULT, new ItemStack(output.getItem(), this.getItem(IMBUEMENT_RESULT).count() + output.getCount()));
+    }
+
+    private boolean hasCraftingFinished() {
+        return this.progress >= this.maxProgress;
+    }
+
+    private void increaseCraftingProgress() {
+        progress++;
+    }
+
+    private boolean isOutputSlotEmptyOrReceivable() {
+        return this.inventory.get(OUTPUT_SLOT).isEmpty() ||
+                this.inventory.get(OUTPUT_SLOT).getCount() < this.inventory.get(OUTPUT_SLOT).getMaxStackSize();
+    }
+
+    private boolean hasRecipe() {
+        Optional<RecipeHolder<ImbuementAltarRecipe>> recipe = getCurrentRecipe();
+        if (recipe.isEmpty()) {
+            return false;
+        }
+
+        ItemStack output = recipe.get().value().assemble(
+                new ImbuementAltarRecipeInput(
+                        this.getItem(IMBUEMENT_BASE),
+                        this.getItem(IMBUEMENT_MATERIAL)
+                ));
+        return canInsertAmountIntoOutputSlot(output.getCount()) && canInsertItemIntoOutputSlot(output);
+    }
+
+    private Optional<RecipeHolder<ImbuementAltarRecipe>> getCurrentRecipe() {
+        return ((ServerLevel) this.level).recipeAccess()
+                .getRecipeFor(ModRecipes.IMBUEMENT_ALTAR_TYPE,
+                        new ImbuementAltarRecipeInput(
+                                this.getItem(IMBUEMENT_BASE),
+                                this.getItem(IMBUEMENT_MATERIAL)
+                        ), level);
+    }
+
+    private boolean canInsertItemIntoOutputSlot(ItemStack output) {
+        return inventory.get(OUTPUT_SLOT).isEmpty() ||
+                inventory.get(OUTPUT_SLOT).getItem() == output.getItem();
+    }
+
+    private boolean canInsertAmountIntoOutputSlot(int count) {
+        int maxCount = inventory.get(OUTPUT_SLOT).isEmpty() ? 64 : inventory.get(OUTPUT_SLOT).getMaxStackSize();
+        int currentCount = inventory.get(OUTPUT_SLOT).getCount();
+
+        return maxCount >= currentCount + count;
+    }
+
+
+/// ///
 
     @Override
     public @Nullable Packet<ClientGamePacketListener> getUpdatePacket() {

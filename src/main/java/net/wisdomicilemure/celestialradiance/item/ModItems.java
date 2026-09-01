@@ -7,7 +7,9 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.SpawnEggItem;
 import net.wisdomicilemure.celestialradiance.CelestialRadiance;
+import net.wisdomicilemure.celestialradiance.entity.ModEntities;
 
 import java.util.function.Function;
 
@@ -73,11 +75,29 @@ public class ModItems {
     public static final Item STONE_BOWL = registerItem("stone_bowl", Item::new);
     public static final Item STONE_ROD = registerItem("stone_rod", Item::new);
 
-    public static final Item GRANITE_ROD = registerItem("granite_rod", Item::new);
-    public static final Item DIORITE_ROD = registerItem("diorite_rod", Item::new);
-    public static final Item ANDESITE_ROD = registerItem("andesite_rod", Item::new);
-    public static final Item DEEPSLATE_ROD = registerItem("deepslate_rod", Item::new);
-    public static final Item TUFF_ROD = registerItem("tuff_rod", Item::new);
+    public static final Item MORTAR_AND_PESTLE = registerItem("mortar_and_pestle", Item::new);
+
+    //public static final Item GRANITE_ROD = registerItem("granite_rod", Item::new);
+    //public static final Item DIORITE_ROD = registerItem("diorite_rod", Item::new);
+    //public static final Item ANDESITE_ROD = registerItem("andesite_rod", Item::new);
+    //public static final Item DEEPSLATE_ROD = registerItem("deepslate_rod", Item::new);
+    //public static final Item TUFF_ROD = registerItem("tuff_rod", Item::new);
+
+
+    public static final Item BONE_DUST = registerItem("bone_dust", Item::new);
+
+
+
+
+    public static final Item SOUL_STAFF = registerItem("soul_staff", Item::new);
+
+
+
+    /*public static final Item SPIRIT_WARRIOR_SPAWN_EGG = registerItem("spirit_warrior_spawn_egg",
+            properties -> new SpawnEggItem(properties.spawnEgg(ModEntities.SPIRIT_WARRIOR))
+            );
+
+     */
 
 
 
@@ -90,19 +110,20 @@ public class ModItems {
 
     private static Item registerItem(String name, Function<Item.Properties, Item> function) {
         return Registry.register(
-                BuiltInRegistries.ITEM,
-                Identifier.fromNamespaceAndPath(
-                        CelestialRadiance.MOD_ID, name),
-                function.apply(new Item.Properties()
-                        .setId(ResourceKey.create(
-                                Registries.ITEM,
-                                Identifier.fromNamespaceAndPath(
-                                        CelestialRadiance.MOD_ID, name)
+                BuiltInRegistries.ITEM, id(name),
+                function.apply(new Item.Properties().setId(ResourceKey.create(
+                                Registries.ITEM, id(name)
                                 )
                         )
                 )
         );
     }
+
+
+    private static Identifier id(String path) {
+        return Identifier.fromNamespaceAndPath(CelestialRadiance.MOD_ID, path);
+    }
+
 
     public static void registerModItems() {
         CelestialRadiance.LOGGER.info("Registering Mod Items for " + CelestialRadiance.MOD_ID);

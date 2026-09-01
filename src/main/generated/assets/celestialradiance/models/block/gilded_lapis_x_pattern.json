@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "celestialradiance:block/gilded_lapis_ends_grid_pattern",
+    "side": "celestialradiance:block/gilded_lapis_x_pattern",
+    "top": "celestialradiance:block/gilded_lapis_ends_grid_pattern"
+  }
+}

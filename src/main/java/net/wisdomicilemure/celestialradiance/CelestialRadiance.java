@@ -7,8 +7,10 @@ import net.minecraft.resources.Identifier;
 import net.wisdomicilemure.celestialradiance.block.ModBlocks;
 import net.wisdomicilemure.celestialradiance.block.entity.ModBlockEntities;
 import net.wisdomicilemure.celestialradiance.creativemodetab.ModCreativeModeTabs;
+import net.wisdomicilemure.celestialradiance.entity.ModEntities;
 import net.wisdomicilemure.celestialradiance.item.ModItems;
 import net.wisdomicilemure.celestialradiance.menu.ModMenuTypes;
+import net.wisdomicilemure.celestialradiance.recipe.ModRecipes;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -25,6 +27,12 @@ public class CelestialRadiance implements ModInitializer {
         ModBlocks.registerModBlocks();
 
         ModBlockEntities.registeringModBlockEntities();
+
+        ModEntities.registeringModEntities();
+
+        //FabricDefaultAttributeRegistry.register(ModEntities.SPIRIT_WARRIOR, SpiritWarriorEntity.createAttributes());
+
+        ModRecipes.registerModRecipes();
 
 	}
 

@@ -1,6 +1,6 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "group": "stonemasonry",
+  "group": "imbuing",
   "ingredients": [
     "celestialradiance:flint_chisel",
     "minecraft:stone"

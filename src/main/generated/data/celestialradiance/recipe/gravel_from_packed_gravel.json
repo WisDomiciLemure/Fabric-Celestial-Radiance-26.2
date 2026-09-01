@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "gravel_blocks",
+  "ingredients": [
+    "celestialradiance:packed_gravel_block"
+  ],
+  "result": {
+    "count": 2,
+    "id": "minecraft:gravel"
+  }
+}

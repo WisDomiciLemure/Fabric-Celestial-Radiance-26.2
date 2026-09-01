@@ -20,6 +20,22 @@ public class ImbuementAltarMenu extends AbstractContainerMenu {
     private final ContainerData data;
 
 
+    //Top to Bottom Arrow Progression
+    //private static final int BASE_SLOT_X = 77;
+    //private static final int BASE_SLOT_Y = 83;
+    //private static final int MATERIAL_SLOT_X = 81;
+    //private static final int MATERIAL_SLOT_Y = 55;
+
+    //Left to Right Arrow Progression
+    private static final int BASE_SLOT_X = 90;
+    private static final int BASE_SLOT_Y = 68;
+    private static final int MATERIAL_SLOT_X = 62;
+    private static final int MATERIAL_SLOT_Y = 72;
+    private static final int OUTPUT_SLOT_X = 144;
+    private static final int OUTPUT_SLOT_Y = 125;
+
+
+
     public ImbuementAltarMenu(int containerId, Inventory inv, BlockPos pos) {
         this(containerId, inv, inv.player.level().getBlockEntity(pos), new SimpleContainerData(2));
     }
@@ -29,19 +45,17 @@ public class ImbuementAltarMenu extends AbstractContainerMenu {
 
         blockEntity = ((ImbuementAltarBlockEntity) entity);
         this.inventory = (Container) blockEntity;
-        this.data = data
-
-                ;
+        this.data = data;
 
 
         addPlayerInventory(inv);
         addPlayerHotbar(inv);
 
 
-        this.addSlot(new Slot(inventory, 0, 26, 11));
-        this.addSlot(new Slot(inventory, 1, 26, 34));
+        this.addSlot(new Slot(inventory, 0, bigSlot(BASE_SLOT_X), bigSlot(BASE_SLOT_Y)));
+        this.addSlot(new Slot(inventory, 1, MATERIAL_SLOT_X, MATERIAL_SLOT_Y));
 
-        this.addSlot(new Slot(inventory, 2, 134, 34) {
+        this.addSlot(new Slot(inventory, 2, bigSlot(OUTPUT_SLOT_X), bigSlot(OUTPUT_SLOT_Y)) {
             @Override
             public boolean mayPlace(ItemStack itemStack) {
                 return false;
@@ -51,6 +65,12 @@ public class ImbuementAltarMenu extends AbstractContainerMenu {
         addDataSlots(data);
     }
 
+    private static int bigSlot(int num) {
+        num = num + 4;
+        return num;
+    }
+
+
     public boolean isCrafting() {
         return data.get(0) > 0;
     }
@@ -58,7 +78,7 @@ public class ImbuementAltarMenu extends AbstractContainerMenu {
     public int getScaledArrowProgress() {
         int progress = this.data.get(0);
         int maxProgress = this.data.get(1);
-        int arrowPixelSize = 78;
+        int arrowPixelSize = 30;
 
         return maxProgress != 0 && progress != 0 ? progress * arrowPixelSize / maxProgress : 0;
     }
@@ -120,17 +140,35 @@ public class ImbuementAltarMenu extends AbstractContainerMenu {
         return this.inventory.stillValid(pPlayer);
     }
 
+
+    private static final int PLAYER_INVENTORY_PIXEL_START = 155;
+    private static final int PLAYER_HOTBAR_PIXEL_START = 213;
+
     private void addPlayerInventory(Inventory playerInventory) {
         for (int i = 0; i < 3; ++i) {
             for (int l = 0; l < 9; ++l) {
-                this.addSlot(new Slot(playerInventory, l + i * 9 + 9, 8 + l * 18, 84 + i * 18));
+                this.addSlot(new
+                        Slot(
+                                playerInventory,
+                                l + i * 9 + 9,
+                                8 + l * 18,
+                                PLAYER_INVENTORY_PIXEL_START + i * 18
+                        )
+                );
             }
         }
     }
 
     private void addPlayerHotbar(Inventory playerInventory) {
         for (int i = 0; i < 9; ++i) {
-            this.addSlot(new Slot(playerInventory, i, 8 + i * 18, 142));
+            this.addSlot(new
+                    Slot(
+                            playerInventory,
+                            i,
+                            8 + i * 18,
+                            PLAYER_HOTBAR_PIXEL_START
+                    )
+            );
         }
     }
 }

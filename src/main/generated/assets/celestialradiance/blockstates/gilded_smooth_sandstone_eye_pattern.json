@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "celestialradiance:block/gilded_smooth_sandstone_eye_pattern",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "celestialradiance:block/gilded_smooth_sandstone_eye_pattern"
+    },
+    "axis=z": {
+      "model": "celestialradiance:block/gilded_smooth_sandstone_eye_pattern",
+      "x": 90
+    }
+  }
+}

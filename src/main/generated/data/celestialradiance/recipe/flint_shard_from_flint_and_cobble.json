@@ -1,13 +1,12 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "category": "equipment",
-  "group": "stonemasonry",
+  "group": "flint_shard",
   "ingredients": [
-    "minecraft:flint",
+    "minecraft:cobblestone",
     "minecraft:flint"
   ],
   "result": {
-    "count": 6,
+    "count": 4,
     "id": "celestialradiance:flint_shard"
   }
 }

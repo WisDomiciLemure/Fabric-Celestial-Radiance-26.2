@@ -1,0 +1,54 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_bone_dust": {
+      "conditions": {
+        "items": [
+          {
+            "items": "celestialradiance:bone_dust"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_soul_quartz": {
+      "conditions": {
+        "items": [
+          {
+            "items": "celestialradiance:soul_quartz"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_stone_rod": {
+      "conditions": {
+        "items": [
+          {
+            "items": "celestialradiance:stone_rod"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "celestialradiance:soul_staff"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_soul_quartz",
+      "has_stone_rod",
+      "has_bone_dust"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "celestialradiance:soul_staff"
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "celestialradiance:block/gilded_smooth_sandstone_ends_corner_stripe_pattern",
+    "side": "celestialradiance:block/gilded_smooth_sandstone_square_ends_pattern",
+    "top": "celestialradiance:block/gilded_smooth_sandstone_ends_corner_stripe_pattern"
+  }
+}

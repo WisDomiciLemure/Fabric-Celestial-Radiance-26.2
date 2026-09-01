@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "gilding",
+  "ingredients": [
+    "minecraft:lapis_block",
+    "minecraft:gold_ingot"
+  ],
+  "result": {
+    "id": "celestialradiance:gilded_lapis_basic_pattern"
+  }
+}

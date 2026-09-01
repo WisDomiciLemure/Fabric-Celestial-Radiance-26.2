@@ -32,8 +32,8 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.SOLAR_GOLD);
                         output.accept(ModItems.BLUE_SILVER);
                         output.accept(ModItems.LUNAR_SILVER);
-                        output.accept(ModItems.RESONANT_COPPER);
-                        output.accept(ModItems.RESONANT_IRON);
+                        //output.accept(ModItems.RESONANT_COPPER);
+                        //output.accept(ModItems.RESONANT_IRON);
 
 
                         output.accept(ModItems.FLINT_SHARD);
@@ -41,6 +41,9 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.FLINT_CHISEL_HEAD);
 
                         output.accept(ModItems.STONE_ROD);
+                        output.accept(ModItems.STONE_BOWL);
+
+                        output.accept(ModItems.MORTAR_AND_PESTLE);
                         /*
                         output.accept(ModItems.GRANITE_ROD);
                         output.accept(ModItems.DIORITE_ROD);
@@ -49,6 +52,13 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.TUFF_ROD);
                         */
 
+                        output.accept(ModItems.BONE_DUST);
+
+
+                        //output.accept(ModItems.SOUL_STAFF);
+
+
+                        //output.accept(ModItems.SPIRIT_WARRIOR_SPAWN_EGG); Spirit Warrior not working
 
                     }).build());
 
@@ -59,9 +69,40 @@ public class ModCreativeModeTabs {
                     .title(Component.translatable("creativemodetab.celestialradiance.celestial_radiance_blocks"))
                     .displayItems((parameters, output) -> {
 
+                        output.accept(ModBlocks.LOOSE_GRAVEL_BLOCK);
+                        output.accept(ModBlocks.PACKED_GRAVEL_BLOCK);
+
                         output.accept(ModBlocks.RESONANT_AMETHYST_BLOCK);
 
                         output.accept(ModBlocks.IMBUEMENT_ALTAR_BLOCK);
+
+
+                        output.accept(ModBlocks.GILDED_LAPIS_BASIC_PATTERN);
+                        output.accept(ModBlocks.GILDED_LAPIS_COMPLEX_PATTERN);
+                        output.accept(ModBlocks.GILDED_LAPIS_EYE_PATTERN);
+
+                        output.accept(ModBlocks.GILDED_LAPIS_DIAMOND_PATTERN);
+                        output.accept(ModBlocks.GILDED_LAPIS_DOUBLE_STRIPE_PATTERN);
+                        output.accept(ModBlocks.GILDED_LAPIS_STRIPE_PATTERN);
+                        output.accept(ModBlocks.GILDED_LAPIS_SQUARE_ENDS_PATTERN);
+
+                        output.accept(ModBlocks.GILDED_LAPIS_V_PATTERN);
+                        output.accept(ModBlocks.GILDED_LAPIS_X_PATTERN);
+                        output.accept(ModBlocks.GILDED_LAPIS_Y_PATTERN);
+
+
+                        output.accept(ModBlocks.GILDED_SMOOTH_SANDSTONE_BASIC_PATTERN);
+                        output.accept(ModBlocks.GILDED_SMOOTH_SANDSTONE_COMPLEX_PATTERN);
+                        output.accept(ModBlocks.GILDED_SMOOTH_SANDSTONE_EYE_PATTERN);
+
+                        output.accept(ModBlocks.GILDED_SMOOTH_SANDSTONE_DIAMOND_PATTERN);
+                        output.accept(ModBlocks.GILDED_SMOOTH_SANDSTONE_DOUBLE_STRIPE_PATTERN);
+                        output.accept(ModBlocks.GILDED_SMOOTH_SANDSTONE_STRIPE_PATTERN);
+                        output.accept(ModBlocks.GILDED_SMOOTH_SANDSTONE_SQUARE_ENDS_PATTERN);
+
+                        output.accept(ModBlocks.GILDED_SMOOTH_SANDSTONE_V_PATTERN);
+                        output.accept(ModBlocks.GILDED_SMOOTH_SANDSTONE_X_PATTERN);
+                        output.accept(ModBlocks.GILDED_SMOOTH_SANDSTONE_Y_PATTERN);
 
 
                     }).build());

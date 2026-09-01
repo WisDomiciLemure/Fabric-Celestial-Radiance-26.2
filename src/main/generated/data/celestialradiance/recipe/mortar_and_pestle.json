@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "stonemasonry",
+  "ingredients": [
+    "celestialradiance:stone_rod",
+    "celestialradiance:stone_bowl"
+  ],
+  "result": {
+    "count": 9,
+    "id": "celestialradiance:mortar_and_pestle"
+  }
+}

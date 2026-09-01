@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "gravel_blocks",
+  "ingredients": [
+    "celestialradiance:flint_shard",
+    "celestialradiance:flint_shard",
+    "celestialradiance:flint_shard",
+    "celestialradiance:flint_shard",
+    "celestialradiance:flint_shard",
+    "celestialradiance:flint_shard",
+    "celestialradiance:flint_shard",
+    "celestialradiance:flint_shard",
+    "celestialradiance:flint_shard"
+  ],
+  "result": {
+    "id": "celestialradiance:loose_gravel_block"
+  }
+}
