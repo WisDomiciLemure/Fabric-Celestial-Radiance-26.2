@@ -175,7 +175,6 @@ public class ModBlocks {
                             .requiresCorrectToolForDrops()
             ));
 
-
     public static final Block GILDED_SMOOTH_SANDSTONE_DIAMOND_PATTERN = registerBlock("gilded_smooth_sandstone_diamond_pattern",
             properties -> new GildedBlock(
                     properties
@@ -228,6 +227,148 @@ public class ModBlocks {
             properties -> new GildedBlock(
                     properties
                             .mapColor(MapColor.SAND)
+                            .strength(3.0F, 3.0F)
+                            .sound(SoundType.STONE)
+                            .requiresCorrectToolForDrops()
+            ));
+
+
+
+    public static final Block GILDED_RED_SMOOTH_SANDSTONE_BASIC_PATTERN = registerBlock("gilded_red_smooth_sandstone_basic_pattern",
+            properties -> new RotatedPillarBlock(
+                    properties
+                            .mapColor(MapColor.COLOR_ORANGE)
+                            .strength(3.0F, 3.0F)
+                            .sound(SoundType.STONE)
+                            .requiresCorrectToolForDrops()
+            ));
+    public static final Block GILDED_RED_SMOOTH_SANDSTONE_COMPLEX_PATTERN = registerBlock("gilded_red_smooth_sandstone_complex_pattern",
+            properties -> new RotatedPillarBlock(
+                    properties
+                            .mapColor(MapColor.COLOR_ORANGE)
+                            .strength(3.0F, 3.0F)
+                            .sound(SoundType.STONE)
+                            .requiresCorrectToolForDrops()
+            ));
+    public static final Block GILDED_RED_SMOOTH_SANDSTONE_EYE_PATTERN = registerBlock("gilded_red_smooth_sandstone_eye_pattern",
+            properties -> new RotatedPillarBlock(
+                    properties
+                            .mapColor(MapColor.COLOR_ORANGE)
+                            .strength(3.0F, 3.0F)
+                            .sound(SoundType.STONE)
+                            .requiresCorrectToolForDrops()
+            ));
+
+
+    public static final Block GILDED_RED_SMOOTH_SANDSTONE_DIAMOND_PATTERN = registerBlock("gilded_red_smooth_sandstone_diamond_pattern",
+            properties -> new GildedBlock(
+                    properties
+                            .mapColor(MapColor.COLOR_ORANGE)
+                            .strength(3.0F, 3.0F)
+                            .sound(SoundType.STONE)
+                            .requiresCorrectToolForDrops()
+            ));
+    public static final Block GILDED_RED_SMOOTH_SANDSTONE_DOUBLE_STRIPE_PATTERN = registerBlock("gilded_red_smooth_sandstone_double_stripe_pattern",
+            properties -> new GildedBlock(
+                    properties
+                            .mapColor(MapColor.COLOR_ORANGE)
+                            .strength(3.0F, 3.0F)
+                            .sound(SoundType.STONE)
+                            .requiresCorrectToolForDrops()
+            ));
+    public static final Block GILDED_RED_SMOOTH_SANDSTONE_STRIPE_PATTERN = registerBlock("gilded_red_smooth_sandstone_stripe_pattern",
+            properties -> new GildedBlock(
+                    properties
+                            .mapColor(MapColor.COLOR_ORANGE)
+                            .strength(3.0F, 3.0F)
+                            .sound(SoundType.STONE)
+                            .requiresCorrectToolForDrops()
+            ));
+    public static final Block GILDED_RED_SMOOTH_SANDSTONE_SQUARE_ENDS_PATTERN = registerBlock("gilded_red_smooth_sandstone_square_ends_pattern",
+            properties -> new GildedBlock(
+                    properties
+                            .mapColor(MapColor.COLOR_ORANGE)
+                            .strength(3.0F, 3.0F)
+                            .sound(SoundType.STONE)
+                            .requiresCorrectToolForDrops()
+            ));
+    public static final Block GILDED_RED_SMOOTH_SANDSTONE_V_PATTERN = registerBlock("gilded_red_smooth_sandstone_v_pattern",
+            properties -> new GildedBlock(
+                    properties
+                            .mapColor(MapColor.COLOR_ORANGE)
+                            .strength(3.0F, 3.0F)
+                            .sound(SoundType.STONE)
+                            .requiresCorrectToolForDrops()
+            ));
+    public static final Block GILDED_RED_SMOOTH_SANDSTONE_X_PATTERN = registerBlock("gilded_red_smooth_sandstone_x_pattern",
+            properties -> new GildedBlock(
+                    properties
+                            .mapColor(MapColor.COLOR_ORANGE)
+                            .strength(3.0F, 3.0F)
+                            .sound(SoundType.STONE)
+                            .requiresCorrectToolForDrops()
+            ));
+    public static final Block GILDED_RED_SMOOTH_SANDSTONE_Y_PATTERN = registerBlock("gilded_red_smooth_sandstone_y_pattern",
+            properties -> new GildedBlock(
+                    properties
+                            .mapColor(MapColor.COLOR_ORANGE)
+                            .strength(3.0F, 3.0F)
+                            .sound(SoundType.STONE)
+                            .requiresCorrectToolForDrops()
+            ));
+
+
+
+//Gilded Wing Patterns
+
+    public static final Block GILDED_LAPIS_WING_PATTERN = registerBlock("gilded_lapis_wing_pattern",
+            properties -> new GildedBlock(
+                    properties
+                            .mapColor(MapColor.LAPIS)
+                            .strength(3.0F, 3.0F)
+                            .sound(SoundType.STONE)
+                            .requiresCorrectToolForDrops()
+            ));
+    public static final Block GILDED_LAPIS_WING_CENTER_PATTERN = registerBlock("gilded_lapis_wing_center_pattern",
+            properties -> new GildedBlock(
+                    properties
+                            .mapColor(MapColor.LAPIS)
+                            .strength(3.0F, 3.0F)
+                            .sound(SoundType.STONE)
+                            .requiresCorrectToolForDrops()
+            ));
+
+
+    public static final Block GILDED_SMOOTH_SANDSTONE_WING_PATTERN = registerBlock("gilded_smooth_sandstone_wing_pattern",
+            properties -> new GildedBlock(
+                    properties
+                            .mapColor(MapColor.SAND)
+                            .strength(3.0F, 3.0F)
+                            .sound(SoundType.STONE)
+                            .requiresCorrectToolForDrops()
+            ));
+    public static final Block GILDED_SMOOTH_SANDSTONE_WING_CENTER_PATTERN = registerBlock("gilded_smooth_sandstone_wing_center_pattern",
+            properties -> new GildedBlock(
+                    properties
+                            .mapColor(MapColor.SAND)
+                            .strength(3.0F, 3.0F)
+                            .sound(SoundType.STONE)
+                            .requiresCorrectToolForDrops()
+            ));
+
+
+    public static final Block GILDED_RED_SMOOTH_SANDSTONE_WING_PATTERN = registerBlock("gilded_red_smooth_sandstone_wing_pattern",
+            properties -> new GildedBlock(
+                    properties
+                            .mapColor(MapColor.COLOR_ORANGE)
+                            .strength(3.0F, 3.0F)
+                            .sound(SoundType.STONE)
+                            .requiresCorrectToolForDrops()
+            ));
+    public static final Block GILDED_RED_SMOOTH_SANDSTONE_WING_CENTER_PATTERN = registerBlock("gilded_gilded_red_smooth_sandstone_wing_center_pattern",
+            properties -> new GildedBlock(
+                    properties
+                            .mapColor(MapColor.COLOR_ORANGE)
                             .strength(3.0F, 3.0F)
                             .sound(SoundType.STONE)
                             .requiresCorrectToolForDrops()

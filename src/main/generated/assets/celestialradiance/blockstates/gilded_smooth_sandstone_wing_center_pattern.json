@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "celestialradiance:block/gilded_smooth_sandstone_wing_center_pattern",
+      "x": 180
+    },
+    "facing=east": {
+      "model": "celestialradiance:block/gilded_smooth_sandstone_wing_center_pattern",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north": {
+      "model": "celestialradiance:block/gilded_smooth_sandstone_wing_center_pattern",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "celestialradiance:block/gilded_smooth_sandstone_wing_center_pattern",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up": {
+      "model": "celestialradiance:block/gilded_smooth_sandstone_wing_center_pattern"
+    },
+    "facing=west": {
+      "model": "celestialradiance:block/gilded_smooth_sandstone_wing_center_pattern",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

@@ -105,6 +105,15 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.GILDED_SMOOTH_SANDSTONE_Y_PATTERN);
 
 
+
+                        output.accept(ModBlocks.GILDED_LAPIS_WING_PATTERN);
+                        output.accept(ModBlocks.GILDED_LAPIS_WING_CENTER_PATTERN);
+                        output.accept(ModBlocks.GILDED_SMOOTH_SANDSTONE_WING_PATTERN);
+                        output.accept(ModBlocks.GILDED_SMOOTH_SANDSTONE_WING_CENTER_PATTERN);
+                        output.accept(ModBlocks.GILDED_RED_SMOOTH_SANDSTONE_WING_PATTERN);
+                        output.accept(ModBlocks.GILDED_RED_SMOOTH_SANDSTONE_WING_CENTER_PATTERN);
+
+
                     }).build());
 
 

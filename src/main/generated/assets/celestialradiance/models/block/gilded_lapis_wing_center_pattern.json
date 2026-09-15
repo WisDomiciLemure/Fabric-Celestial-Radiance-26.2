@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube_directional",
+  "textures": {
+    "down": "celestialradiance:block/gilded_lapis_wing_center_pattern_down",
+    "east": "celestialradiance:block/gilded_lapis_wing_center_pattern_east_or_south",
+    "north": "celestialradiance:block/gilded_lapis_wing_center_pattern_west_or_north",
+    "particle": "celestialradiance:block/gilded_lapis_wing_center_pattern_up",
+    "south": "celestialradiance:block/gilded_lapis_wing_center_pattern_east_or_south",
+    "up": "celestialradiance:block/gilded_lapis_wing_center_pattern_up",
+    "west": "celestialradiance:block/gilded_lapis_wing_center_pattern_west_or_north"
+  }
+}

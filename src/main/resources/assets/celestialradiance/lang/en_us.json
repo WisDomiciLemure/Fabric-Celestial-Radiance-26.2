@@ -63,6 +63,24 @@
   "block.celestialradiance.gilded_smooth_sandstone_x_pattern": "Gilded Smooth Sandstone X Pattern",
   "block.celestialradiance.gilded_smooth_sandstone_y_pattern": "Gilded Smooth Sandstone Y Pattern",
 
+  "block.celestialradiance.gilded_red_smooth_sandstone_basic_pattern": "Gilded Red Smooth Sandstone Basic Pattern",
+  "block.celestialradiance.gilded_red_smooth_sandstone_complex_pattern": "Gilded Red Smooth Sandstone Complex Pattern",
+  "block.celestialradiance.gilded_red_smooth_sandstone_eye_pattern": "Gilded Red Smooth Sandstone Eye Pattern",
+  "block.celestialradiance.gilded_red_smooth_sandstone_diamond_pattern": "Gilded Red Smooth Sandstone Diamond Pattern",
+  "block.celestialradiance.gilded_red_smooth_sandstone_stripe_pattern": "Gilded Red Smooth Sandstone Stripe Pattern",
+  "block.celestialradiance.gilded_red_smooth_sandstone_double_stripe_pattern": "Gilded Red Smooth Sandstone Double Stripe Pattern",
+  "block.celestialradiance.gilded_red_smooth_sandstone_square_ends_pattern": "Gilded Red Smooth Sandstone Square Ends Pattern",
+  "block.celestialradiance.gilded_red_smooth_sandstone_v_pattern": "Gilded Red Smooth Sandstone V Pattern",
+  "block.celestialradiance.gilded_red_smooth_sandstone_x_pattern": "Gilded Red Smooth Sandstone X Pattern",
+  "block.celestialradiance.gilded_red_smooth_sandstone_y_pattern": "Gilded Red Smooth Sandstone Y Pattern",
+
+  "block.celestialradiance.gilded_lapis_wing_pattern": "Gilded Lapis Wing Pattern",
+  "block.celestialradiance.gilded_lapis_wing_center_pattern": "Gilded Lapis Wing Center Pattern",
+  "block.celestialradiance.gilded_smooth_sandstone_wing_pattern": "Gilded Smooth Sandstone Wing Pattern",
+  "block.celestialradiance.gilded_smooth_sandstone_wing_center_pattern": "Gilded Smooth Sandstone Wing Center Pattern",
+  "block.celestialradiance.gilded_red_smooth_sandstone_wing_pattern": "Gilded Red Smooth Sandstone Wing Pattern",
+  "block.celestialradiance.gilded_red_smooth_sandstone_wing_center_pattern": "Gilded Red Smooth Sandstone Wing Center Pattern",
+
 
   "creativemodetab.celestialradiance.celestial_radiance_items": "Celestial Radiance Items",
   "creativemodetab.celestialradiance.celestial_radiance_blocks": "Celestial Radiance Blocks"

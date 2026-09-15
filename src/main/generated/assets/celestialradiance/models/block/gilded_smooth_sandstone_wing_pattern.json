@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube_directional",
+  "textures": {
+    "down": "celestialradiance:block/gilded_smooth_sandstone_wing_pattern_down",
+    "east": "celestialradiance:block/gilded_smooth_sandstone_wing_pattern_east",
+    "north": "celestialradiance:block/gilded_smooth_sandstone_wing_pattern_north",
+    "particle": "celestialradiance:block/gilded_smooth_sandstone_wing_pattern_up",
+    "south": "celestialradiance:block/gilded_smooth_sandstone_wing_pattern_south",
+    "up": "celestialradiance:block/gilded_smooth_sandstone_wing_pattern_up",
+    "west": "celestialradiance:block/gilded_smooth_sandstone_wing_pattern_west"
+  }
+}
