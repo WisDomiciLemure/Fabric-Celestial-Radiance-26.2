@@ -66,6 +66,14 @@ public class ModBlocks {
             ));
 
 
+    public static final Block GILDED_LAPIS = registerBlock("gilded_lapis",
+            properties -> new RotatedPillarBlock(
+                    properties
+                            .mapColor(MapColor.LAPIS)
+                            .strength(3.0F, 3.0F)
+                            .sound(SoundType.STONE)
+                            .requiresCorrectToolForDrops()
+            ));
     public static final Block GILDED_LAPIS_BASIC_PATTERN = registerBlock("gilded_lapis_basic_pattern",
             properties -> new RotatedPillarBlock(
                     properties
@@ -150,6 +158,14 @@ public class ModBlocks {
             ));
 
 
+    public static final Block GILDED_SMOOTH_SANDSTONE = registerBlock("gilded_smooth_sandstone",
+            properties -> new RotatedPillarBlock(
+                    properties
+                            .mapColor(MapColor.SAND)
+                            .strength(3.0F, 3.0F)
+                            .sound(SoundType.STONE)
+                            .requiresCorrectToolForDrops()
+            ));
     public static final Block GILDED_SMOOTH_SANDSTONE_BASIC_PATTERN = registerBlock("gilded_smooth_sandstone_basic_pattern",
             properties -> new RotatedPillarBlock(
                     properties
@@ -234,6 +250,14 @@ public class ModBlocks {
 
 
 
+    public static final Block GILDED_RED_SMOOTH_SANDSTONE = registerBlock("gilded_red_smooth_sandstone",
+            properties -> new RotatedPillarBlock(
+                    properties
+                            .mapColor(MapColor.COLOR_ORANGE)
+                            .strength(3.0F, 3.0F)
+                            .sound(SoundType.STONE)
+                            .requiresCorrectToolForDrops()
+            ));
     public static final Block GILDED_RED_SMOOTH_SANDSTONE_BASIC_PATTERN = registerBlock("gilded_red_smooth_sandstone_basic_pattern",
             properties -> new RotatedPillarBlock(
                     properties
@@ -365,7 +389,7 @@ public class ModBlocks {
                             .sound(SoundType.STONE)
                             .requiresCorrectToolForDrops()
             ));
-    public static final Block GILDED_RED_SMOOTH_SANDSTONE_WING_CENTER_PATTERN = registerBlock("gilded_gilded_red_smooth_sandstone_wing_center_pattern",
+    public static final Block GILDED_RED_SMOOTH_SANDSTONE_WING_CENTER_PATTERN = registerBlock("gilded_red_smooth_sandstone_wing_center_pattern",
             properties -> new GildedBlock(
                     properties
                             .mapColor(MapColor.COLOR_ORANGE)

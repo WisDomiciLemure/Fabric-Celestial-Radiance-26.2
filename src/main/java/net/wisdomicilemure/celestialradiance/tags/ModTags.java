@@ -17,6 +17,10 @@ public class ModTags {
 
         public static final TagKey<Block> GILDED_LAPIS = createTag("gilded_lapis");
         public static final TagKey<Block> GILDED_SMOOTH_SANDSTONE = createTag("gilded_smooth_sandstone");
+        public static final TagKey<Block> GILDED_RED_SMOOTH_SANDSTONE = createTag("gilded_red_smooth_sandstone");
+        public static final TagKey<Block> GILDED_WINGS = createTag("gilded_wings");
+        public static final TagKey<Block> GILDED_WING_PATTERN = createTag("gilded_wing_pattern");
+        public static final TagKey<Block> GILDED_WING_CENTER_PATTERN = createTag("gilded_wing_center_pattern");
 
 
 
@@ -31,6 +35,14 @@ public class ModTags {
         public static final TagKey<Item> CAN_CHISEL = createTag("can_chisel");
         public static final TagKey<Item> CAN_PESTLE = createTag("can_pestle");
         public static final TagKey<Item> CHISELS = createTag("chisels");
+
+        public static final TagKey<Item> GILDED_LAPIS_ITEM = createTag("gilded_lapis");
+        public static final TagKey<Item> GILDED_SMOOTH_SANDSTONE_ITEM = createTag("gilded_smooth_sandstone");
+        public static final TagKey<Item> GILDED_RED_SMOOTH_SANDSTONE_ITEM = createTag("gilded_red_smooth_sandstone");
+        public static final TagKey<Item> GILDED_WINGS_ITEM = createTag("gilded_wings");
+        public static final TagKey<Item> GILDED_WING_PATTERN_ITEM = createTag("gilded_wing_pattern");
+        public static final TagKey<Item> GILDED_WING_CENTER_PATTERN_ITEM = createTag("gilded_wing_center_pattern");
+
 
 
 

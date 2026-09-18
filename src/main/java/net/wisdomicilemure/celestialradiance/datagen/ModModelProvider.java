@@ -79,7 +79,7 @@ public class ModModelProvider extends FabricModelProvider {
 
 
 
-
+        blockModelGenerators.createTrivialCube(ModBlocks.GILDED_LAPIS);
 
         createSimpleGilded(ModBlocks.GILDED_LAPIS_BASIC_PATTERN, blockModelGenerators);
         createSimpleGilded(ModBlocks.GILDED_LAPIS_COMPLEX_PATTERN, blockModelGenerators);
@@ -109,6 +109,9 @@ public class ModModelProvider extends FabricModelProvider {
                 ModBlocks.GILDED_LAPIS_X_PATTERN, blockModelGenerators);
 
 
+
+        blockModelGenerators.createTrivialCube(ModBlocks.GILDED_SMOOTH_SANDSTONE);
+
         createSimpleGilded(ModBlocks.GILDED_SMOOTH_SANDSTONE_BASIC_PATTERN, blockModelGenerators);
         createSimpleGilded(ModBlocks.GILDED_SMOOTH_SANDSTONE_COMPLEX_PATTERN, blockModelGenerators);
         createSimpleGilded(ModBlocks.GILDED_SMOOTH_SANDSTONE_EYE_PATTERN, blockModelGenerators);
@@ -137,6 +140,8 @@ public class ModModelProvider extends FabricModelProvider {
                 ModBlocks.GILDED_SMOOTH_SANDSTONE_X_PATTERN, blockModelGenerators);
 
 
+
+        blockModelGenerators.createTrivialCube(ModBlocks.GILDED_RED_SMOOTH_SANDSTONE);
 
         createSimpleGilded(ModBlocks.GILDED_RED_SMOOTH_SANDSTONE_BASIC_PATTERN, blockModelGenerators);
         createSimpleGilded(ModBlocks.GILDED_RED_SMOOTH_SANDSTONE_COMPLEX_PATTERN, blockModelGenerators);

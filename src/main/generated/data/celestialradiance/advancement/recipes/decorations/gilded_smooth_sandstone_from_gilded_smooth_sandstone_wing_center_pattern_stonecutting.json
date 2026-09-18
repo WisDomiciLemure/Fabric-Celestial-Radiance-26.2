@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_gilded_smooth_sandstone_wing_center_pattern": {
+      "conditions": {
+        "items": [
+          {
+            "items": "celestialradiance:gilded_smooth_sandstone_wing_center_pattern"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "celestialradiance:gilded_smooth_sandstone_from_gilded_smooth_sandstone_wing_center_pattern_stonecutting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_gilded_smooth_sandstone_wing_center_pattern"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "celestialradiance:gilded_smooth_sandstone_from_gilded_smooth_sandstone_wing_center_pattern_stonecutting"
+    ]
+  }
+}

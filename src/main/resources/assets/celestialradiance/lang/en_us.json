@@ -41,6 +41,7 @@
 
   "block.celestialradiance.imbuement_altar_block": "Imbuement Altar Block",
 
+  "block.celestialradiance.gilded_lapis": "Gilded Lapis",
   "block.celestialradiance.gilded_lapis_basic_pattern": "Gilded Lapis Basic Pattern",
   "block.celestialradiance.gilded_lapis_complex_pattern": "Gilded Lapis Complex Pattern",
   "block.celestialradiance.gilded_lapis_eye_pattern": "Gilded Lapis Eye Pattern",
@@ -52,6 +53,7 @@
   "block.celestialradiance.gilded_lapis_x_pattern": "Gilded Lapis X Pattern",
   "block.celestialradiance.gilded_lapis_y_pattern": "Gilded Lapis Y Pattern",
 
+  "block.celestialradiance.gilded_smooth_sandstone": "Gilded Smooth Sandstone",
   "block.celestialradiance.gilded_smooth_sandstone_basic_pattern": "Gilded Smooth Sandstone Basic Pattern",
   "block.celestialradiance.gilded_smooth_sandstone_complex_pattern": "Gilded Smooth Sandstone Complex Pattern",
   "block.celestialradiance.gilded_smooth_sandstone_eye_pattern": "Gilded Smooth Sandstone Eye Pattern",
@@ -63,6 +65,7 @@
   "block.celestialradiance.gilded_smooth_sandstone_x_pattern": "Gilded Smooth Sandstone X Pattern",
   "block.celestialradiance.gilded_smooth_sandstone_y_pattern": "Gilded Smooth Sandstone Y Pattern",
 
+  "block.celestialradiance.gilded_red_smooth_sandstone": "Gilded Red Smooth Sandstone",
   "block.celestialradiance.gilded_red_smooth_sandstone_basic_pattern": "Gilded Red Smooth Sandstone Basic Pattern",
   "block.celestialradiance.gilded_red_smooth_sandstone_complex_pattern": "Gilded Red Smooth Sandstone Complex Pattern",
   "block.celestialradiance.gilded_red_smooth_sandstone_eye_pattern": "Gilded Red Smooth Sandstone Eye Pattern",

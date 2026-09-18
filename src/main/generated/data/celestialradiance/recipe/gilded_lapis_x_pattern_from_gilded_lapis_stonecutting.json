@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "celestialradiance:gilded_lapis",
+  "result": {
+    "id": "celestialradiance:gilded_lapis_x_pattern"
+  }
+}

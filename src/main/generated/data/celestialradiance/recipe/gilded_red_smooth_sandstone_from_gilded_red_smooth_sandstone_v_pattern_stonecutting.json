@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "celestialradiance:gilded_red_smooth_sandstone_v_pattern",
+  "result": {
+    "id": "celestialradiance:gilded_red_smooth_sandstone"
+  }
+}

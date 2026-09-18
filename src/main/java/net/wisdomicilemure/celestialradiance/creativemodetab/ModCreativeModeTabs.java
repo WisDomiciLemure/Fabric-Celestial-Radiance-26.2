@@ -77,6 +77,8 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.IMBUEMENT_ALTAR_BLOCK);
 
 
+                        output.accept(ModBlocks.GILDED_LAPIS);
+
                         output.accept(ModBlocks.GILDED_LAPIS_BASIC_PATTERN);
                         output.accept(ModBlocks.GILDED_LAPIS_COMPLEX_PATTERN);
                         output.accept(ModBlocks.GILDED_LAPIS_EYE_PATTERN);
@@ -91,6 +93,8 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.GILDED_LAPIS_Y_PATTERN);
 
 
+                        output.accept(ModBlocks.GILDED_SMOOTH_SANDSTONE);
+
                         output.accept(ModBlocks.GILDED_SMOOTH_SANDSTONE_BASIC_PATTERN);
                         output.accept(ModBlocks.GILDED_SMOOTH_SANDSTONE_COMPLEX_PATTERN);
                         output.accept(ModBlocks.GILDED_SMOOTH_SANDSTONE_EYE_PATTERN);
@@ -103,6 +107,22 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.GILDED_SMOOTH_SANDSTONE_V_PATTERN);
                         output.accept(ModBlocks.GILDED_SMOOTH_SANDSTONE_X_PATTERN);
                         output.accept(ModBlocks.GILDED_SMOOTH_SANDSTONE_Y_PATTERN);
+
+
+                        output.accept(ModBlocks.GILDED_RED_SMOOTH_SANDSTONE);
+
+                        output.accept(ModBlocks.GILDED_RED_SMOOTH_SANDSTONE_BASIC_PATTERN);
+                        output.accept(ModBlocks.GILDED_RED_SMOOTH_SANDSTONE_COMPLEX_PATTERN);
+                        output.accept(ModBlocks.GILDED_RED_SMOOTH_SANDSTONE_EYE_PATTERN);
+
+                        output.accept(ModBlocks.GILDED_RED_SMOOTH_SANDSTONE_DIAMOND_PATTERN);
+                        output.accept(ModBlocks.GILDED_RED_SMOOTH_SANDSTONE_DOUBLE_STRIPE_PATTERN);
+                        output.accept(ModBlocks.GILDED_RED_SMOOTH_SANDSTONE_STRIPE_PATTERN);
+                        output.accept(ModBlocks.GILDED_RED_SMOOTH_SANDSTONE_SQUARE_ENDS_PATTERN);
+
+                        output.accept(ModBlocks.GILDED_RED_SMOOTH_SANDSTONE_V_PATTERN);
+                        output.accept(ModBlocks.GILDED_RED_SMOOTH_SANDSTONE_X_PATTERN);
+                        output.accept(ModBlocks.GILDED_RED_SMOOTH_SANDSTONE_Y_PATTERN);
 
 
 

@@ -2,14 +2,11 @@ package net.wisdomicilemure.celestialradiance.datagen;
 
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider;
-import net.minecraft.advancements.triggers.Criterion;
+import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagsProvider;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.recipes.*;
-import net.minecraft.tags.ItemTags;
-import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.Ingredient;
-import net.minecraft.world.item.crafting.ShapelessRecipe;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
@@ -20,9 +17,6 @@ import net.wisdomicilemure.celestialradiance.tags.ModTags;
 
 import java.util.List;
 import java.util.concurrent.CompletableFuture;
-
-import static net.minecraft.data.recipes.RecipeProvider.getHasName;
-import static net.minecraft.data.recipes.RecipeProvider.getItemName;
 
 public class ModRecipeProvider extends FabricRecipeProvider {
     public ModRecipeProvider(FabricPackOutput output, CompletableFuture<HolderLookup.Provider> registriesFuture) {
@@ -253,18 +247,32 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .save(recipeOutput, "gilded_lapis_basic_pattern");
 
 
-                Block base = ModBlocks.GILDED_LAPIS_BASIC_PATTERN;
-                stonecutterResultFromBase(RecipeCategory.DECORATIONS, ModBlocks.GILDED_LAPIS_COMPLEX_PATTERN, base);
-                stonecutterResultFromBase(RecipeCategory.DECORATIONS, ModBlocks.GILDED_LAPIS_EYE_PATTERN, base);
+                Block lapis_base = ModBlocks.GILDED_LAPIS;
+                Block smooth_sandstone_base = ModBlocks.GILDED_SMOOTH_SANDSTONE;
+                Block red_smooth_sandstone_base = ModBlocks.GILDED_RED_SMOOTH_SANDSTONE;
+                RecipeCategory rpDeco = RecipeCategory.DECORATIONS;
+
+                ModBlockTagProvider.GILDED_LAPIS_SET.forEach(result -> stonecutterResultFromBase(rpDeco, result, lapis_base));
+                ModBlockTagProvider.GILDED_LAPIS_SET.forEach(result -> stonecutterResultFromBase(rpDeco, lapis_base, result));
+                ModBlockTagProvider.GILDED_SMOOTH_SANDSTONE_SET.forEach(result -> stonecutterResultFromBase(rpDeco, result, smooth_sandstone_base));
+                ModBlockTagProvider.GILDED_SMOOTH_SANDSTONE_SET.forEach(result -> stonecutterResultFromBase(rpDeco, smooth_sandstone_base, result));
+                ModBlockTagProvider.GILDED_RED_SMOOTH_SANDSTONE_SET.forEach(result -> stonecutterResultFromBase(rpDeco, result, red_smooth_sandstone_base));
+                ModBlockTagProvider.GILDED_RED_SMOOTH_SANDSTONE_SET.forEach(result -> stonecutterResultFromBase(rpDeco, red_smooth_sandstone_base, result));
+
 
                 /*
-                ImbuementAltarRecipeBuilder.imbuementAltar(
-                        RecipeCategory.MISC,
-                        Items.GOLD_INGOT,
-                        ModItems.SUNSTONE,
-                        ModItems.RED_GOLD
-                );
-
+                private static final Map<BlockFamily.Variant, RecipeProvider.FamilyStonecutterRecipeProvider> STONECUTTER_RECIPE_BUILDERS = ImmutableMap.<BlockFamily.Variant, RecipeProvider.FamilyStonecutterRecipeProvider>builder()
+                        .put(BlockFamily.Variant.SLAB, (context, result, base) -> context.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, base, 2))
+                        .put(BlockFamily.Variant.STAIRS, (context, result, base) -> context.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, base, 1))
+                        .put(BlockFamily.Variant.BRICKS, (context, result, base) -> context.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, base, 1))
+                        .put(BlockFamily.Variant.WALL, (context, result, base) -> context.stonecutterResultFromBase(RecipeCategory.DECORATIONS, result, base, 1))
+                        .put(BlockFamily.Variant.CHISELED, (context, result, base) -> context.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, base, 1))
+                        .put(BlockFamily.Variant.POLISHED, (context, result, base) -> context.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, base, 1))
+                        .put(BlockFamily.Variant.CUT, (context, result, base) -> context.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, base, 1))
+                        .put(BlockFamily.Variant.TILES, (context, result, base) -> context.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, base, 1))
+                        .put(BlockFamily.Variant.PILLAR, (context, result, base) -> context.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, base, 1))
+                        .put(BlockFamily.Variant.COBBLED, (context, result, base) -> context.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, base, 1))
+                        .build();
                  */
 
                 singleImbuement(RecipeCategory.MISC, Items.GOLD_INGOT, ModItems.SUNSTONE, ModItems.RED_GOLD)
@@ -275,6 +283,19 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                             .unlockedBy(getHasName(Items.QUARTZ), has(Items.QUARTZ))
                             .unlockedBy(getHasName(Items.SOUL_SAND), has(Items.SOUL_SAND))
                             .save(output, "celestialradiance:soul_quartz_from_imbuing");
+
+
+
+
+
+
+
+
+
+
+
+
+
             }
         };
     }
@@ -325,6 +346,18 @@ public class ModRecipeProvider extends FabricRecipeProvider {
 
      */
 
+    /*
+    public void stonecutterResultFromBase(final RecipeCategory category, final ItemLike result, final Ingredient base, final int count) {
+        SingleItemRecipeBuilder.stonecutting(base, category, result, count)
+                .unlockedBy(getHasName(base), this.has(base))
+                .save(output, getConversionRecipeName(result, base) + "_stonecutting")
+                .save(this.output, getConversionRecipeName(result, base) + "_stonecutting");
+    }
+    public static String getConversionRecipeName(final ItemLike product, final ItemLike material) {
+        return getItemName(product) + "_from_" + getItemName(material);
+    }
+
+ */
 
 
 

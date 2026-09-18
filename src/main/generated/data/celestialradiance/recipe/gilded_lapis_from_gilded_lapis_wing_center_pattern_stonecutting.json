@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "celestialradiance:gilded_lapis_wing_center_pattern",
+  "result": {
+    "id": "celestialradiance:gilded_lapis"
+  }
+}
